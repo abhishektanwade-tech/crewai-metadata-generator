@@ -1,0 +1,9 @@
+__pycache__/
+.env
+.env.*
+*.pyc
+.DS_Store
+*.log
+venv/
+/dist/
+*.sqlite3
